@@ -27,4 +27,4 @@ Aplikasi alarm Android berbasis **Jetpack Compose** yang dirancang untuk mencega
 
 1. Clone repository ini:
    ```bash
-   git clone [https://github.com/USERNAME_KAMU/Bangkit.git](https://github.com/USERNAME_KAMU/Bangkit.git)
+   git clone [https://github.com/anugrahfirdaus917-hub/Bangkit.git](https://github.com/anugrahfirdaus917-hub/Bangkit.git)
